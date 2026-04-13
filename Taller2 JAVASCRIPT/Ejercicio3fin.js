@@ -1,3 +1,7 @@
+/**
+ * Imprimir todos los números primos entre 2 y 1.000 inclusive.
+ */
+
 for(let i=2; i<=1000;i++){
     let esPrimo=true;
 
